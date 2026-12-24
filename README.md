@@ -20,6 +20,14 @@ git clone https://github.com/onezuppi/rustore-apk "$HOME\.codex\skills\rustore-a
 
 Обновление: `git pull` в папке скилла.
 
+Без git, через [skillpm](https://skillpm.dev/) (пакет [rustore-apk](https://www.npmjs.com/package/rustore-apk) в npm). Выполните в папке проекта:
+
+```powershell
+npx skillpm install rustore-apk
+```
+
+Скилл установится в `.agents/skills/rustore-apk` этого проекта и подключится к найденным агентам.
+
 После установки начните новую сессию и напишите, например: "скачай APK приложения X из RuStore".
 
 ## Запуск вручную
