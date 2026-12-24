@@ -20,7 +20,13 @@ git clone https://github.com/onezuppi/rustore-apk "$HOME\.codex\skills\rustore-a
 
 Обновление: `git pull` в папке скилла.
 
-Без git, через [skillpm](https://skillpm.dev/) (пакет [rustore-apk](https://www.npmjs.com/package/rustore-apk) в npm). Выполните в папке проекта:
+Без git, через [skillpm](https://skillpm.dev/) (пакет [rustore-apk](https://www.npmjs.com/package/rustore-apk) в npm). Выполните в папке проекта.
+
+Если в папке нет `package.json`, сначала создайте его. Иначе npm установит пакет в родительскую папку, и skillpm не найдет скилл.
+
+```powershell
+npm init -y
+```
 
 ```powershell
 npx skillpm install rustore-apk
