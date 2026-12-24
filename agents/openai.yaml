@@ -1,0 +1,4 @@
+interface:
+  display_name: "RuStore APK"
+  short_description: "Поиск и скачивание APK из RuStore"
+  default_prompt: "Используй $rustore-apk и найди приложение в RuStore."

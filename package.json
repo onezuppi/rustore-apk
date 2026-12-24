@@ -1,0 +1,10 @@
+{
+  "name": "rustore-apk",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Поиск и скачивание APK из RuStore",
+  "type": "module",
+  "engines": { "node": ">=22.2" },
+  "scripts": { "test": "node --test" }
+}
